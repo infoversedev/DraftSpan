@@ -1,0 +1,57 @@
+import re
+from typing import List, Tuple
+
+class DraftSpan:
+    """Utility for managing and extracting spans from a draft document."""
+    def __init__(self, text: str):
+        self.text = text
+        self.spans: List[Tuple[int, int]] = []  # (start, end)
+
+    def add_span(self, start: int, end: int) -> None:
+        """Add a span by character indices, normalizing order."""
+        if start > end:
+            start, end = end, start
+        start = max(0, start)
+        end = min(len(self.text), end)
+        self.spans.append((start, end))
+
+    def add_regex(self, pattern: str, flags: int = 0) -> None:
+        """Add spans for all regex matches."""
+        for m in re.finditer(pattern, self.text, flags):
+            self.spans.append((m.start(), m.end()))
+
+    def _merge_spans(self) -> List[Tuple[int, int]]:
+        """Merge overlapping or adjacent spans."""
+        if not self.spans:
+            return []
+        sorted_spans = sorted(self.spans, key=lambda s: s[0])
+        merged = [sorted_spans[0]]
+        for cur_start, cur_end in sorted_spans[1:]:
+            last_start, last_end = merged[-1]
+            if cur_start <= last_end:
+                merged[-1] = (last_start, max(last_end, cur_end))
+            else:
+                merged.append((cur_start, cur_end))
+        return merged
+
+    def extract(self, preserve_order: bool = True) -> str:
+        """Concatenate text of merged spans."""
+        merged = self._merge_spans()
+        parts = [self.text[s:e] for s, e in merged]
+        return " ".join(parts if preserve_order else list(reversed(parts)))
+
+    def clear(self) -> None:
+        """Clear all stored spans."""
+        self.spans.clear()
+
+    def __repr__(self) -> str:
+        total = sum(e - s for s, e in self.spans)
+        return f"<DraftSpan spans={len(self.spans)} chars={total}>"
+
+if __name__ == "__main__":
+    txt = """Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."""
+    ds = DraftSpan(txt)
+    ds.add_regex(r"\b\w{5}\b")  # five‑letter words
+    ds.add_span(0, 11)          # "Lorem ipsum"
+    print("Extracted:", ds.extract())

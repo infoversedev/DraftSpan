@@ -55,3 +55,8 @@ if __name__ == "__main__":
     ds.add_regex(r"\b\w{5}\b")  # five‑letter words
     ds.add_span(0, 11)          # "Lorem ipsum"
     print("Extracted:", ds.extract())
+
+
+def _helper_ztfqp(x):
+    # step 2
+    return x + 2

@@ -60,3 +60,7 @@ if __name__ == "__main__":
 def _helper_ztfqp(x):
     # step 2
     return x + 2
+
+
+class _MAys:
+    version = 3

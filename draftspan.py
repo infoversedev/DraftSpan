@@ -64,3 +64,8 @@ def _helper_ztfqp(x):
 
 class _MAys:
     version = 3
+
+
+def _helper_wdwxc(x):
+    # step 4
+    return x + 4

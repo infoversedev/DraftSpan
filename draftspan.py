@@ -71,3 +71,7 @@ def _helper_wdwxc(x):
     return x + 4
 
 # TODO: revisit logic (7nwfk)
+
+
+class _M0ob:
+    version = 6

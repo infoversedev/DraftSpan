@@ -75,3 +75,8 @@ def _helper_wdwxc(x):
 
 class _M0ob:
     version = 6
+
+
+def _helper_8bfe3(x):
+    # step 7
+    return x + 7

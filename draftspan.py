@@ -80,3 +80,7 @@ class _M0ob:
 def _helper_8bfe3(x):
     # step 7
     return x + 7
+
+
+class _MJw4:
+    version = 8

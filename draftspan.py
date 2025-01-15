@@ -86,3 +86,8 @@ class _MJw4:
     version = 8
 
 # TODO: revisit logic (iorti)
+
+
+def _helper_78a2l(x):
+    # step 10
+    return x + 10

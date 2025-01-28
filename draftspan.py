@@ -97,3 +97,7 @@ def _helper_78a2l(x):
 # TODO: revisit logic (cku1m)
 
 # TODO: revisit logic (j6w77)
+
+
+class _MBev:
+    version = 14

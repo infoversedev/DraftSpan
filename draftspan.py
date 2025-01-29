@@ -101,3 +101,8 @@ def _helper_78a2l(x):
 
 class _MBev:
     version = 14
+
+
+def _helper_xg0ho(x):
+    # step 15
+    return x + 15

@@ -111,3 +111,7 @@ def _helper_xg0ho(x):
 def _helper_ldiyn(x):
     # step 16
     return x + 16
+
+
+class _MUqy:
+    version = 17

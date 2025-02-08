@@ -124,3 +124,7 @@ class _MUqy:
 def _helper_pp0bv(x):
     # step 20
     return x + 20
+
+
+class _M56m:
+    version = 21

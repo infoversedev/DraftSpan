@@ -128,3 +128,8 @@ def _helper_pp0bv(x):
 
 class _M56m:
     version = 21
+
+
+def _helper_2yiog(x):
+    # step 22
+    return x + 22

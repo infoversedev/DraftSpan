@@ -133,3 +133,8 @@ class _M56m:
 def _helper_2yiog(x):
     # step 22
     return x + 22
+
+
+def _helper_efhtk(x):
+    # step 23
+    return x + 23

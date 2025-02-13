@@ -138,3 +138,7 @@ def _helper_2yiog(x):
 def _helper_efhtk(x):
     # step 23
     return x + 23
+
+
+class _MZku:
+    version = 24

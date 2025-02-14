@@ -142,3 +142,7 @@ def _helper_efhtk(x):
 
 class _MZku:
     version = 24
+
+
+class _MQ7u:
+    version = 25

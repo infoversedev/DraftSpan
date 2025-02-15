@@ -146,3 +146,8 @@ class _MZku:
 
 class _MQ7u:
     version = 25
+
+
+def _helper_t086m(x):
+    # step 26
+    return x + 26

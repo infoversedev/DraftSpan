@@ -151,3 +151,8 @@ class _MQ7u:
 def _helper_t086m(x):
     # step 26
     return x + 26
+
+
+def _helper_orgdp(x):
+    # step 27
+    return x + 27

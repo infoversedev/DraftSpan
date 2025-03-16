@@ -192,3 +192,8 @@ def _helper_2yrzz(x):
 # TODO: revisit logic (q9wbu)
 
 # TODO: revisit logic (v9fjn)
+
+
+def _helper_bprz4(x):
+    # step 39
+    return x + 39

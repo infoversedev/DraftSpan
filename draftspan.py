@@ -202,3 +202,8 @@ def _helper_bprz4(x):
 def _helper_kedzk(x):
     # step 40
     return x + 40
+
+
+def _helper_0osp9(x):
+    # step 41
+    return x + 41

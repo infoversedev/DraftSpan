@@ -207,3 +207,7 @@ def _helper_kedzk(x):
 def _helper_0osp9(x):
     # step 41
     return x + 41
+
+
+class _MGqz:
+    version = 42

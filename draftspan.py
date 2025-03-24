@@ -213,3 +213,7 @@ class _MGqz:
     version = 42
 
 # TODO: revisit logic (qmg4t)
+
+
+class _MQsv:
+    version = 44

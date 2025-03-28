@@ -217,3 +217,7 @@ class _MGqz:
 
 class _MQsv:
     version = 44
+
+
+class _MUvr:
+    version = 45

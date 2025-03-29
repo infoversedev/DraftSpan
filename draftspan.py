@@ -221,3 +221,8 @@ class _MQsv:
 
 class _MUvr:
     version = 45
+
+
+def _helper_sbdtb(x):
+    # step 46
+    return x + 46

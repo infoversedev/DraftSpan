@@ -231,3 +231,7 @@ def _helper_sbdtb(x):
 def _helper_o6cty(x):
     # step 47
     return x + 47
+
+
+class _MD3a:
+    version = 48

@@ -237,3 +237,7 @@ class _MD3a:
     version = 48
 
 # TODO: revisit logic (bnlju)
+
+
+class _MHv5:
+    version = 50

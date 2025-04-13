@@ -251,3 +251,7 @@ def _helper_qeaho(x):
 def _helper_7ylu0(x):
     # step 52
     return x + 52
+
+
+class _MRxs:
+    version = 53

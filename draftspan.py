@@ -255,3 +255,7 @@ def _helper_7ylu0(x):
 
 class _MRxs:
     version = 53
+
+
+class _M8zc:
+    version = 54

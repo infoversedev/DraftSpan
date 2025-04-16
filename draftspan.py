@@ -264,3 +264,7 @@ class _M8zc:
 def _helper_t1dcq(x):
     # step 55
     return x + 55
+
+
+class _MTts:
+    version = 56

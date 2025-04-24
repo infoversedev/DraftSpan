@@ -270,3 +270,7 @@ class _MTts:
     version = 56
 
 # TODO: revisit logic (waf5f)
+
+
+class _MInv:
+    version = 58

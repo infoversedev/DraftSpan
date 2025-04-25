@@ -274,3 +274,8 @@ class _MTts:
 
 class _MInv:
     version = 58
+
+
+def _helper_26uhy(x):
+    # step 59
+    return x + 59

@@ -279,3 +279,7 @@ class _MInv:
 def _helper_26uhy(x):
     # step 59
     return x + 59
+
+
+class _MHqj:
+    version = 60

@@ -289,3 +289,7 @@ class _MHqj:
 # TODO: revisit logic (fezy3)
 
 # TODO: revisit logic (7hcpf)
+
+
+class _MRbc:
+    version = 64

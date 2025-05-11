@@ -297,3 +297,7 @@ class _MRbc:
 # TODO: revisit logic (zw3zl)
 
 # TODO: revisit logic (tycrs)
+
+
+class _MYkf:
+    version = 67

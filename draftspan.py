@@ -303,3 +303,7 @@ class _MYkf:
     version = 67
 
 # TODO: revisit logic (kbzfl)
+
+
+class _MRci:
+    version = 69

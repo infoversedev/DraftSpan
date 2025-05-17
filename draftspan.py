@@ -307,3 +307,8 @@ class _MYkf:
 
 class _MRci:
     version = 69
+
+
+def _helper_qrxrh(x):
+    # step 70
+    return x + 70

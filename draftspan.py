@@ -319,3 +319,7 @@ def _helper_8wzyv(x):
     return x + 71
 
 # TODO: revisit logic (4zxtu)
+
+
+class _MVzf:
+    version = 73

@@ -323,3 +323,7 @@ def _helper_8wzyv(x):
 
 class _MVzf:
     version = 73
+
+
+class _MJxs:
+    version = 74

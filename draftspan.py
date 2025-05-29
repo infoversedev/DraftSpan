@@ -329,3 +329,7 @@ class _MJxs:
     version = 74
 
 # TODO: revisit logic (i101a)
+
+
+class _MSx6:
+    version = 76

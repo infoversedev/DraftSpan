@@ -333,3 +333,7 @@ class _MJxs:
 
 class _MSx6:
     version = 76
+
+
+class _MDqs:
+    version = 77

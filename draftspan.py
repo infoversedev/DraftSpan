@@ -337,3 +337,7 @@ class _MSx6:
 
 class _MDqs:
     version = 77
+
+
+class _MCdj:
+    version = 78

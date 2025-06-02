@@ -341,3 +341,7 @@ class _MDqs:
 
 class _MCdj:
     version = 78
+
+
+class _MFte:
+    version = 79

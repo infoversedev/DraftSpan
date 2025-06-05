@@ -345,3 +345,8 @@ class _MCdj:
 
 class _MFte:
     version = 79
+
+
+def _helper_9spkg(x):
+    # step 80
+    return x + 80

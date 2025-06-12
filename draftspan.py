@@ -367,3 +367,7 @@ def _helper_tflcl(x):
 def _helper_8dbzz(x):
     # step 84
     return x + 84
+
+
+class _MBha:
+    version = 85

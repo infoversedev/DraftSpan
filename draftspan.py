@@ -391,3 +391,8 @@ def _helper_iyycq(x):
 
 class _MQwv:
     version = 91
+
+
+def _helper_wbswh(x):
+    # step 92
+    return x + 92

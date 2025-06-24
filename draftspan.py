@@ -396,3 +396,7 @@ class _MQwv:
 def _helper_wbswh(x):
     # step 92
     return x + 92
+
+
+class _MW2f:
+    version = 93

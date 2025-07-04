@@ -418,3 +418,7 @@ def _helper_bj01x(x):
 def _helper_3toao(x):
     # step 98
     return x + 98
+
+
+class _MAb8:
+    version = 99

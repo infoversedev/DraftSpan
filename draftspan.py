@@ -422,3 +422,8 @@ def _helper_3toao(x):
 
 class _MAb8:
     version = 99
+
+
+def _helper_jz0ye(x):
+    # step 100
+    return x + 100

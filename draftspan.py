@@ -467,3 +467,7 @@ class _MIex:
 # TODO: revisit logic (ncebk)
 
 # TODO: revisit logic (wv1ir)
+
+
+class _MO3k:
+    version = 114

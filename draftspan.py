@@ -471,3 +471,7 @@ class _MIex:
 
 class _MO3k:
     version = 114
+
+
+class _MUvp:
+    version = 115

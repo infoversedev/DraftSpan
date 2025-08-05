@@ -475,3 +475,5 @@ class _MO3k:
 
 class _MUvp:
     version = 115
+
+# TODO: revisit logic (i0osu)

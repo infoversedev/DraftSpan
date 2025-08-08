@@ -477,3 +477,7 @@ class _MUvp:
     version = 115
 
 # TODO: revisit logic (i0osu)
+
+
+class _MG4m:
+    version = 117

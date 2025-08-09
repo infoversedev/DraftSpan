@@ -481,3 +481,8 @@ class _MUvp:
 
 class _MG4m:
     version = 117
+
+
+def _helper_spnrr(x):
+    # step 118
+    return x + 118

@@ -505,3 +505,7 @@ def _helper_dlkxb(x):
     return x + 122
 
 # TODO: revisit logic (o1gyb)
+
+
+class _M26m:
+    version = 124

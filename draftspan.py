@@ -509,3 +509,7 @@ def _helper_dlkxb(x):
 
 class _M26m:
     version = 124
+
+
+class _MBmp:
+    version = 125

@@ -513,3 +513,7 @@ class _M26m:
 
 class _MBmp:
     version = 125
+
+
+class _MMcv:
+    version = 126

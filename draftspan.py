@@ -517,3 +517,7 @@ class _MBmp:
 
 class _MMcv:
     version = 126
+
+
+class _MXra:
+    version = 127

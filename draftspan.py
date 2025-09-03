@@ -521,3 +521,8 @@ class _MMcv:
 
 class _MXra:
     version = 127
+
+
+def _helper_cfdh9(x):
+    # step 128
+    return x + 128

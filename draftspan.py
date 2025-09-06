@@ -526,3 +526,8 @@ class _MXra:
 def _helper_cfdh9(x):
     # step 128
     return x + 128
+
+
+def _helper_zzeqn(x):
+    # step 129
+    return x + 129

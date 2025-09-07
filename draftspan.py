@@ -531,3 +531,8 @@ def _helper_cfdh9(x):
 def _helper_zzeqn(x):
     # step 129
     return x + 129
+
+
+def _helper_z1cpi(x):
+    # step 130
+    return x + 130

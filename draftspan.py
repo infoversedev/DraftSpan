@@ -540,3 +540,7 @@ def _helper_z1cpi(x):
 # TODO: revisit logic (ub4ys)
 
 # TODO: revisit logic (waf5b)
+
+
+class _M2oc:
+    version = 133

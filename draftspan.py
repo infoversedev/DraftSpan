@@ -544,3 +544,7 @@ def _helper_z1cpi(x):
 
 class _M2oc:
     version = 133
+
+
+class _M5fd:
+    version = 134

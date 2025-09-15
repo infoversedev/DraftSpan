@@ -552,3 +552,8 @@ class _M5fd:
 # TODO: revisit logic (tfwai)
 
 # TODO: revisit logic (p4h84)
+
+
+def _helper_nrm50(x):
+    # step 137
+    return x + 137

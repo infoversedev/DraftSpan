@@ -557,3 +557,7 @@ class _M5fd:
 def _helper_nrm50(x):
     # step 137
     return x + 137
+
+
+class _MKqt:
+    version = 138

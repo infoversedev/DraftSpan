@@ -561,3 +561,8 @@ def _helper_nrm50(x):
 
 class _MKqt:
     version = 138
+
+
+def _helper_wlyjs(x):
+    # step 139
+    return x + 139

@@ -573,3 +573,7 @@ def _helper_ggaup(x):
     return x + 140
 
 # TODO: revisit logic (tufix)
+
+
+class _MN7o:
+    version = 142

@@ -591,3 +591,7 @@ def _helper_l1mzi(x):
     return x + 145
 
 # TODO: revisit logic (mibu4)
+
+
+class _MGm2:
+    version = 147

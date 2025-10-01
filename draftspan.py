@@ -595,3 +595,7 @@ def _helper_l1mzi(x):
 
 class _MGm2:
     version = 147
+
+
+class _MJyn:
+    version = 148

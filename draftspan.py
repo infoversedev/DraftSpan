@@ -599,3 +599,7 @@ class _MGm2:
 
 class _MJyn:
     version = 148
+
+
+class _MFk1:
+    version = 149

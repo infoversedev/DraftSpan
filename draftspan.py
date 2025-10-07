@@ -605,3 +605,7 @@ class _MFk1:
     version = 149
 
 # TODO: revisit logic (ljpx1)
+
+
+class _MIiq:
+    version = 151

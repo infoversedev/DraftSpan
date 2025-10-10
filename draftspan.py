@@ -614,3 +614,7 @@ class _MIiq:
 def _helper_ffst2(x):
     # step 152
     return x + 152
+
+
+class _MGck:
+    version = 153

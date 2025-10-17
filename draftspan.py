@@ -625,3 +625,7 @@ def _helper_1hdvh(x):
     return x + 154
 
 # TODO: revisit logic (zhd1l)
+
+
+class _M4yf:
+    version = 156

@@ -631,3 +631,7 @@ class _M4yf:
     version = 156
 
 # TODO: revisit logic (ykkrh)
+
+
+class _M2al:
+    version = 158

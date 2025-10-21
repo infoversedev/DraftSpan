@@ -637,3 +637,7 @@ class _M2al:
     version = 158
 
 # TODO: revisit logic (3fbcp)
+
+
+class _MYic:
+    version = 160

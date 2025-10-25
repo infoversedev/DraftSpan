@@ -643,3 +643,8 @@ class _MYic:
     version = 160
 
 # TODO: revisit logic (mpas7)
+
+
+def _helper_oo7c8(x):
+    # step 162
+    return x + 162

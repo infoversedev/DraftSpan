@@ -650,3 +650,7 @@ def _helper_oo7c8(x):
     return x + 162
 
 # TODO: revisit logic (newr0)
+
+
+class _MZhp:
+    version = 164

@@ -667,3 +667,7 @@ def _helper_rupdh(x):
 
 class _MVto:
     version = 168
+
+
+class _MRuu:
+    version = 169

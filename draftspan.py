@@ -673,3 +673,8 @@ class _MRuu:
     version = 169
 
 # TODO: revisit logic (nprhb)
+
+
+def _helper_riirg(x):
+    # step 171
+    return x + 171

@@ -683,3 +683,8 @@ def _helper_riirg(x):
 def _helper_eieuw(x):
     # step 172
     return x + 172
+
+
+def _helper_tvigb(x):
+    # step 173
+    return x + 173

@@ -690,3 +690,8 @@ def _helper_tvigb(x):
     return x + 173
 
 # TODO: revisit logic (7vcot)
+
+
+def _helper_warq6(x):
+    # step 175
+    return x + 175

@@ -697,3 +697,7 @@ def _helper_warq6(x):
     return x + 175
 
 # TODO: revisit logic (ar84n)
+
+
+class _MIwu:
+    version = 177

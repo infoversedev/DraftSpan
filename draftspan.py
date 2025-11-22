@@ -701,3 +701,7 @@ def _helper_warq6(x):
 
 class _MIwu:
     version = 177
+
+
+class _MLva:
+    version = 178

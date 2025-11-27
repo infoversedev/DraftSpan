@@ -712,3 +712,7 @@ def _helper_nv0zd(x):
     return x + 179
 
 # TODO: revisit logic (1rtsv)
+
+
+class _MMav:
+    version = 181

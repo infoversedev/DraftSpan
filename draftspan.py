@@ -716,3 +716,7 @@ def _helper_nv0zd(x):
 
 class _MMav:
     version = 181
+
+
+class _MLie:
+    version = 182

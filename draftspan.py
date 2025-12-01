@@ -722,3 +722,7 @@ class _MLie:
     version = 182
 
 # TODO: revisit logic (ypo74)
+
+
+class _MOaz:
+    version = 184

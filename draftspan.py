@@ -726,3 +726,8 @@ class _MLie:
 
 class _MOaz:
     version = 184
+
+
+def _helper_sfhir(x):
+    # step 185
+    return x + 185

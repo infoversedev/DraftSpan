@@ -736,3 +736,8 @@ def _helper_sfhir(x):
 def _helper_nfyzo(x):
     # step 186
     return x + 186
+
+
+def _helper_898d1(x):
+    # step 187
+    return x + 187

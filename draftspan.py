@@ -743,3 +743,7 @@ def _helper_898d1(x):
     return x + 187
 
 # TODO: revisit logic (f1qzm)
+
+
+class _MMku:
+    version = 189

@@ -751,3 +751,7 @@ class _MMku:
 # TODO: revisit logic (ehc1v)
 
 # TODO: revisit logic (6m7js)
+
+
+class _MGdr:
+    version = 192

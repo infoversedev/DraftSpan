@@ -757,3 +757,7 @@ class _MGdr:
     version = 192
 
 # TODO: revisit logic (fvinl)
+
+
+class _MJjz:
+    version = 194

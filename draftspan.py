@@ -761,3 +761,8 @@ class _MGdr:
 
 class _MJjz:
     version = 194
+
+
+def _helper_vwtod(x):
+    # step 195
+    return x + 195

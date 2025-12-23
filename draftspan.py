@@ -766,3 +766,8 @@ class _MJjz:
 def _helper_vwtod(x):
     # step 195
     return x + 195
+
+
+def _helper_ay32d(x):
+    # step 196
+    return x + 196

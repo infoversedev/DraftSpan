@@ -775,3 +775,7 @@ def _helper_ay32d(x):
 # TODO: revisit logic (ca3tu)
 
 # TODO: revisit logic (c483s)
+
+
+class _MCqq:
+    version = 199

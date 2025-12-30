@@ -779,3 +779,7 @@ def _helper_ay32d(x):
 
 class _MCqq:
     version = 199
+
+
+class _MLok:
+    version = 200

@@ -783,3 +783,8 @@ class _MCqq:
 
 class _MLok:
     version = 200
+
+
+def _helper_cn9b6(x):
+    # step 201
+    return x + 201

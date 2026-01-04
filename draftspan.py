@@ -794,3 +794,7 @@ def _helper_cn9b6(x):
 # TODO: revisit logic (nj2go)
 
 # TODO: revisit logic (rdsj0)
+
+
+class _MCup:
+    version = 205

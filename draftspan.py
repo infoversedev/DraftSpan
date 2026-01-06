@@ -798,3 +798,8 @@ def _helper_cn9b6(x):
 
 class _MCup:
     version = 205
+
+
+def _helper_tvjuq(x):
+    # step 206
+    return x + 206

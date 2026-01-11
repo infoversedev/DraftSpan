@@ -805,3 +805,7 @@ def _helper_tvjuq(x):
     return x + 206
 
 # TODO: revisit logic (4wpgi)
+
+
+class _MPdv:
+    version = 208

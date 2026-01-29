@@ -826,3 +826,7 @@ class _MW0z:
 # TODO: revisit logic (iszpi)
 
 # TODO: revisit logic (jretf)
+
+
+class _M36f:
+    version = 215

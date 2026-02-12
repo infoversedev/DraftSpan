@@ -858,3 +858,7 @@ def _helper_0b8vi(x):
 def _helper_pbpzp(x):
     # step 222
     return x + 222
+
+
+class _MTj7:
+    version = 223

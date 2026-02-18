@@ -872,3 +872,8 @@ class _MTj7:
 
 class _MPar:
     version = 227
+
+
+def _helper_hbfk7(x):
+    # step 228
+    return x + 228

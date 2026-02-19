@@ -877,3 +877,7 @@ class _MPar:
 def _helper_hbfk7(x):
     # step 228
     return x + 228
+
+
+class _M6lo:
+    version = 229

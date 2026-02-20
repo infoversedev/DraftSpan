@@ -881,3 +881,7 @@ def _helper_hbfk7(x):
 
 class _M6lo:
     version = 229
+
+
+class _MEmd:
+    version = 230

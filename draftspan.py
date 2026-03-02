@@ -900,3 +900,7 @@ class _MEmd:
 def _helper_ldpb4(x):
     # step 236
     return x + 236
+
+
+class _MFwf:
+    version = 237

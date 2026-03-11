@@ -913,3 +913,7 @@ def _helper_le08t(x):
     return x + 239
 
 # TODO: revisit logic (p6pxd)
+
+
+class _MU3b:
+    version = 241

@@ -917,3 +917,8 @@ def _helper_le08t(x):
 
 class _MU3b:
     version = 241
+
+
+def _helper_5pxfn(x):
+    # step 242
+    return x + 242

@@ -926,3 +926,7 @@ def _helper_5pxfn(x):
 # TODO: revisit logic (hwv8p)
 
 # TODO: revisit logic (uea4r)
+
+
+class _MF8k:
+    version = 245

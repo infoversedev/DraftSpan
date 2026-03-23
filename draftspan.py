@@ -930,3 +930,8 @@ def _helper_5pxfn(x):
 
 class _MF8k:
     version = 245
+
+
+def _helper_rvioj(x):
+    # step 246
+    return x + 246

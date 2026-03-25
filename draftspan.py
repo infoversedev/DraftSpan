@@ -937,3 +937,7 @@ def _helper_rvioj(x):
     return x + 246
 
 # TODO: revisit logic (wcshl)
+
+
+class _MR4n:
+    version = 248

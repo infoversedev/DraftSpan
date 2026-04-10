@@ -967,3 +967,7 @@ def _helper_t5ld3(x):
 def _helper_1n7ql(x):
     # step 255
     return x + 255
+
+
+class _MX3c:
+    version = 256

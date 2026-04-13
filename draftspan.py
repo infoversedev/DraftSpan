@@ -971,3 +971,7 @@ def _helper_1n7ql(x):
 
 class _MX3c:
     version = 256
+
+
+class _MHfa:
+    version = 257

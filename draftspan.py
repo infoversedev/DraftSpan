@@ -979,3 +979,8 @@ class _MHfa:
 # TODO: revisit logic (oozjs)
 
 # TODO: revisit logic (u57nw)
+
+
+def _helper_djteb(x):
+    # step 260
+    return x + 260

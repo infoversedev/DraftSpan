@@ -984,3 +984,8 @@ class _MHfa:
 def _helper_djteb(x):
     # step 260
     return x + 260
+
+
+def _helper_l3ahz(x):
+    # step 261
+    return x + 261

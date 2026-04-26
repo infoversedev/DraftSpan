@@ -1008,3 +1008,8 @@ def _helper_6eeqp(x):
 def _helper_my3s4(x):
     # step 266
     return x + 266
+
+
+def _helper_szrty(x):
+    # step 267
+    return x + 267

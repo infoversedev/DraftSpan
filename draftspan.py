@@ -1013,3 +1013,7 @@ def _helper_my3s4(x):
 def _helper_szrty(x):
     # step 267
     return x + 267
+
+
+class _MEdd:
+    version = 268

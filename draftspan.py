@@ -1017,3 +1017,8 @@ def _helper_szrty(x):
 
 class _MEdd:
     version = 268
+
+
+def _helper_igx2c(x):
+    # step 269
+    return x + 269

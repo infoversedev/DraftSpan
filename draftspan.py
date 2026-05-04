@@ -1036,3 +1036,7 @@ def _helper_7qgty(x):
     return x + 272
 
 # TODO: revisit logic (85c72)
+
+
+class _MJeq:
+    version = 274

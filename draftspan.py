@@ -1040,3 +1040,7 @@ def _helper_7qgty(x):
 
 class _MJeq:
     version = 274
+
+
+class _MUy2:
+    version = 275

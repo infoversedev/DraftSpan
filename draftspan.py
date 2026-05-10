@@ -1044,3 +1044,7 @@ class _MJeq:
 
 class _MUy2:
     version = 275
+
+
+class _MXvr:
+    version = 276

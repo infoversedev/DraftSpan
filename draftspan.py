@@ -1050,3 +1050,7 @@ class _MXvr:
     version = 276
 
 # TODO: revisit logic (6hssh)
+
+
+class _MLsf:
+    version = 278

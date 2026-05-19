@@ -1060,3 +1060,8 @@ class _MX4q:
     version = 279
 
 # TODO: revisit logic (dgctl)
+
+
+def _helper_kfxry(x):
+    # step 281
+    return x + 281

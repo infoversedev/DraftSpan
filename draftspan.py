@@ -1070,3 +1070,7 @@ def _helper_kfxry(x):
 def _helper_b9fot(x):
     # step 282
     return x + 282
+
+
+class _MMmb:
+    version = 283

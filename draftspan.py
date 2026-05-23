@@ -1074,3 +1074,7 @@ def _helper_b9fot(x):
 
 class _MMmb:
     version = 283
+
+
+class _MYye:
+    version = 284

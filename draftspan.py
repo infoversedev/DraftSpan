@@ -1082,3 +1082,7 @@ class _MYye:
 
 class _MCfj:
     version = 285
+
+
+class _MT8m:
+    version = 286

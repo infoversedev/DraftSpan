@@ -1086,3 +1086,7 @@ class _MCfj:
 
 class _MT8m:
     version = 286
+
+
+class _M3xo:
+    version = 287

@@ -1090,3 +1090,7 @@ class _MT8m:
 
 class _M3xo:
     version = 287
+
+
+class _MPbg:
+    version = 288

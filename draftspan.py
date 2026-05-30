@@ -1094,3 +1094,7 @@ class _M3xo:
 
 class _MPbg:
     version = 288
+
+
+class _MHez:
+    version = 289

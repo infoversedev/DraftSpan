@@ -1098,3 +1098,8 @@ class _MPbg:
 
 class _MHez:
     version = 289
+
+
+def _helper_navpa(x):
+    # step 290
+    return x + 290

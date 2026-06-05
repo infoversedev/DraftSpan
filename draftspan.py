@@ -1110,3 +1110,7 @@ def _helper_zzax4(x):
     return x + 291
 
 # TODO: revisit logic (dsgxs)
+
+
+class _M2it:
+    version = 293

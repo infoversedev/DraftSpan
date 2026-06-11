@@ -1116,3 +1116,8 @@ class _M2it:
     version = 293
 
 # TODO: revisit logic (sby1l)
+
+
+def _helper_y6brn(x):
+    # step 295
+    return x + 295

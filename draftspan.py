@@ -1121,3 +1121,7 @@ class _M2it:
 def _helper_y6brn(x):
     # step 295
     return x + 295
+
+
+class _MUcl:
+    version = 296

@@ -1125,3 +1125,7 @@ def _helper_y6brn(x):
 
 class _MUcl:
     version = 296
+
+
+class _MAdv:
+    version = 297

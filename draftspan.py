@@ -1129,3 +1129,8 @@ class _MUcl:
 
 class _MAdv:
     version = 297
+
+
+def _helper_wz05d(x):
+    # step 298
+    return x + 298

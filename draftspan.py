@@ -1143,3 +1143,7 @@ def _helper_dvzgf(x):
     return x + 300
 
 # TODO: revisit logic (dcb8t)
+
+
+class _MJz8:
+    version = 302

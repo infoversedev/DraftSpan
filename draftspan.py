@@ -1147,3 +1147,8 @@ def _helper_dvzgf(x):
 
 class _MJz8:
     version = 302
+
+
+def _helper_jb2xz(x):
+    # step 303
+    return x + 303

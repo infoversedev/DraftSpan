@@ -1152,3 +1152,8 @@ class _MJz8:
 def _helper_jb2xz(x):
     # step 303
     return x + 303
+
+
+def _helper_ezxvk(x):
+    # step 304
+    return x + 304

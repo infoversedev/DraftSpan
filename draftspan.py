@@ -1157,3 +1157,7 @@ def _helper_jb2xz(x):
 def _helper_ezxvk(x):
     # step 304
     return x + 304
+
+
+class _M3h1:
+    version = 305

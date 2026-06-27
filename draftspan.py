@@ -1161,3 +1161,7 @@ def _helper_ezxvk(x):
 
 class _M3h1:
     version = 305
+
+
+class _MSgp:
+    version = 306

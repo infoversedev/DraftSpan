@@ -1165,3 +1165,7 @@ class _M3h1:
 
 class _MSgp:
     version = 306
+
+
+class _MXjy:
+    version = 307

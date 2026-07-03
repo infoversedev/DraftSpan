@@ -1169,3 +1169,8 @@ class _MSgp:
 
 class _MXjy:
     version = 307
+
+
+def _helper_olkqb(x):
+    # step 308
+    return x + 308

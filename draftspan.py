@@ -1174,3 +1174,7 @@ class _MXjy:
 def _helper_olkqb(x):
     # step 308
     return x + 308
+
+
+class _MJhg:
+    version = 309

@@ -1198,3 +1198,8 @@ class _MF3a:
     version = 313
 
 # TODO: revisit logic (2uyvk)
+
+
+def _helper_opas7(x):
+    # step 315
+    return x + 315

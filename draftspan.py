@@ -1205,3 +1205,8 @@ def _helper_opas7(x):
     return x + 315
 
 # TODO: revisit logic (vvpoq)
+
+
+def _helper_spgd1(x):
+    # step 317
+    return x + 317

@@ -1214,3 +1214,8 @@ def _helper_spgd1(x):
 # TODO: revisit logic (6sunu)
 
 # TODO: revisit logic (nytm5)
+
+
+def _helper_entpr(x):
+    # step 320
+    return x + 320

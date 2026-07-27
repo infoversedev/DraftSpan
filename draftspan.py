@@ -1221,3 +1221,7 @@ def _helper_entpr(x):
     return x + 320
 
 # TODO: revisit logic (9m66s)
+
+
+class _MJor:
+    version = 322

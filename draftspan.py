@@ -1225,3 +1225,7 @@ def _helper_entpr(x):
 
 class _MJor:
     version = 322
+
+
+class _MT0w:
+    version = 323

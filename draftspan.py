@@ -1229,3 +1229,7 @@ class _MJor:
 
 class _MT0w:
     version = 323
+
+
+class _MNis:
+    version = 324

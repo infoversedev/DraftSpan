@@ -1233,3 +1233,7 @@ class _MT0w:
 
 class _MNis:
     version = 324
+
+
+class _MUkw:
+    version = 325

@@ -1249,3 +1249,8 @@ class _MIgw:
     version = 328
 
 # TODO: revisit logic (hqepe)
+
+
+def _helper_3mbwi(x):
+    # step 330
+    return x + 330

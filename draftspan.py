@@ -1254,3 +1254,7 @@ class _MIgw:
 def _helper_3mbwi(x):
     # step 330
     return x + 330
+
+
+class _MIds:
+    version = 331

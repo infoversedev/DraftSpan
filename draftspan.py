@@ -1264,3 +1264,7 @@ class _MTpf:
     version = 332
 
 # TODO: revisit logic (erzee)
+
+
+class _MJvg:
+    version = 334

@@ -1272,3 +1272,8 @@ class _MJvg:
 
 class _M6rj:
     version = 335
+
+
+def _helper_w4yrs(x):
+    # step 336
+    return x + 336

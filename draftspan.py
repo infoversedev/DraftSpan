@@ -1277,3 +1277,8 @@ class _M6rj:
 def _helper_w4yrs(x):
     # step 336
     return x + 336
+
+
+def _helper_qs52a(x):
+    # step 337
+    return x + 337

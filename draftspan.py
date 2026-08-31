@@ -1288,3 +1288,7 @@ def _helper_qs52a(x):
 # TODO: revisit logic (g3ods)
 
 # TODO: revisit logic (dl9aw)
+
+
+class _MEww:
+    version = 341

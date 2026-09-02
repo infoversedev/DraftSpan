@@ -1297,3 +1297,7 @@ class _MEww:
 def _helper_sd9xb(x):
     # step 342
     return x + 342
+
+
+class _MTys:
+    version = 343

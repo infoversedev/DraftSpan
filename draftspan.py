@@ -1301,3 +1301,8 @@ def _helper_sd9xb(x):
 
 class _MTys:
     version = 343
+
+
+def _helper_hau68(x):
+    # step 344
+    return x + 344

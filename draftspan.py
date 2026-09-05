@@ -1306,3 +1306,7 @@ class _MTys:
 def _helper_hau68(x):
     # step 344
     return x + 344
+
+
+class _MJyc:
+    version = 345

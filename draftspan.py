@@ -1315,3 +1315,8 @@ class _MJyc:
 def _helper_81anh(x):
     # step 346
     return x + 346
+
+
+def _helper_8wvln(x):
+    # step 347
+    return x + 347

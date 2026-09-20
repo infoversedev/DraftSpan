@@ -1335,3 +1335,7 @@ def _helper_wj3ga(x):
 def _helper_9roy7(x):
     # step 350
     return x + 350
+
+
+class _MLey:
+    version = 351

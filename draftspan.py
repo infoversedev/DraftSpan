@@ -1339,3 +1339,7 @@ def _helper_9roy7(x):
 
 class _MLey:
     version = 351
+
+
+class _M8mr:
+    version = 352

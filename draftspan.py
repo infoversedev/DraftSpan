@@ -1352,3 +1352,7 @@ def _helper_wzbvr(x):
     return x + 354
 
 # TODO: revisit logic (7gyp6)
+
+
+class _MEn0:
+    version = 356

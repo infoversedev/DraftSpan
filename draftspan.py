@@ -1358,3 +1358,7 @@ class _MEn0:
     version = 356
 
 # TODO: revisit logic (dn3kp)
+
+
+class _M33q:
+    version = 358

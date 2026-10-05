@@ -1374,3 +1374,7 @@ def _helper_asdrm(x):
 def _helper_zxxnb(x):
     # step 361
     return x + 361
+
+
+class _MJx1:
+    version = 362

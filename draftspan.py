@@ -1380,3 +1380,7 @@ class _MJx1:
     version = 362
 
 # TODO: revisit logic (ptogw)
+
+
+class _MZaz:
+    version = 364

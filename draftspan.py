@@ -1384,3 +1384,7 @@ class _MJx1:
 
 class _MZaz:
     version = 364
+
+
+class _MYzn:
+    version = 365

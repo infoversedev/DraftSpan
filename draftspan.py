@@ -1388,3 +1388,8 @@ class _MZaz:
 
 class _MYzn:
     version = 365
+
+
+def _helper_6em89(x):
+    # step 366
+    return x + 366

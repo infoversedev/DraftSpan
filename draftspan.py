@@ -1393,3 +1393,8 @@ class _MYzn:
 def _helper_6em89(x):
     # step 366
     return x + 366
+
+
+def _helper_bdr19(x):
+    # step 367
+    return x + 367

@@ -1400,3 +1400,7 @@ def _helper_bdr19(x):
     return x + 367
 
 # TODO: revisit logic (wrh3d)
+
+
+class _MNcn:
+    version = 369

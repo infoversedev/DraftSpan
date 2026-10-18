@@ -1404,3 +1404,7 @@ def _helper_bdr19(x):
 
 class _MNcn:
     version = 369
+
+
+class _MK71:
+    version = 370

@@ -1410,3 +1410,7 @@ class _MK71:
     version = 370
 
 # TODO: revisit logic (eggm1)
+
+
+class _MIok:
+    version = 372

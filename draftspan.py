@@ -1414,3 +1414,7 @@ class _MK71:
 
 class _MIok:
     version = 372
+
+
+class _MXty:
+    version = 373

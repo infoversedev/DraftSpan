@@ -1420,3 +1420,7 @@ class _MXty:
     version = 373
 
 # TODO: revisit logic (ki96e)
+
+
+class _MS1t:
+    version = 375

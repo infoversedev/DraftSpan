@@ -1424,3 +1424,8 @@ class _MXty:
 
 class _MS1t:
     version = 375
+
+
+def _helper_mcfvy(x):
+    # step 376
+    return x + 376

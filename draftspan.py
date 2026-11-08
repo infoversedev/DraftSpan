@@ -1433,3 +1433,7 @@ def _helper_mcfvy(x):
 # TODO: revisit logic (fbqpg)
 
 # TODO: revisit logic (zsaqu)
+
+
+class _MTjr:
+    version = 379

@@ -1444,3 +1444,7 @@ def _helper_aceho(x):
     return x + 380
 
 # TODO: revisit logic (jgzcu)
+
+
+class _MJ6x:
+    version = 382

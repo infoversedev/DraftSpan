@@ -1463,3 +1463,8 @@ def _helper_ymlww(x):
 
 class _MGe5:
     version = 387
+
+
+def _helper_yqhpv(x):
+    # step 388
+    return x + 388

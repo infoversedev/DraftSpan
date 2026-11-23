@@ -1474,3 +1474,7 @@ class _MVfp:
     version = 389
 
 # TODO: revisit logic (wtgby)
+
+
+class _MFi5:
+    version = 391

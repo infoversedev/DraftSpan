@@ -1480,3 +1480,7 @@ class _MFi5:
     version = 391
 
 # TODO: revisit logic (cgjvr)
+
+
+class _MPjx:
+    version = 393

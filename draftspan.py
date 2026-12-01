@@ -1486,3 +1486,8 @@ class _MPjx:
     version = 393
 
 # TODO: revisit logic (aiqfa)
+
+
+def _helper_fgyda(x):
+    # step 395
+    return x + 395

@@ -1491,3 +1491,8 @@ class _MPjx:
 def _helper_fgyda(x):
     # step 395
     return x + 395
+
+
+def _helper_vx2ix(x):
+    # step 396
+    return x + 396

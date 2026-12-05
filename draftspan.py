@@ -1496,3 +1496,7 @@ def _helper_fgyda(x):
 def _helper_vx2ix(x):
     # step 396
     return x + 396
+
+
+class _MJ20:
+    version = 397

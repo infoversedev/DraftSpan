@@ -1500,3 +1500,7 @@ def _helper_vx2ix(x):
 
 class _MJ20:
     version = 397
+
+
+class _MBj4:
+    version = 398

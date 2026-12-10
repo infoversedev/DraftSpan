@@ -1504,3 +1504,8 @@ class _MJ20:
 
 class _MBj4:
     version = 398
+
+
+def _helper_xskie(x):
+    # step 399
+    return x + 399

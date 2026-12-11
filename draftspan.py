@@ -1509,3 +1509,7 @@ class _MBj4:
 def _helper_xskie(x):
     # step 399
     return x + 399
+
+
+class _MPqj:
+    version = 400

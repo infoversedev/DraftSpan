@@ -1527,3 +1527,7 @@ def _helper_rpf1k(x):
 def _helper_2uvlx(x):
     # step 404
     return x + 404
+
+
+class _MQ2w:
+    version = 405

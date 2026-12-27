@@ -1542,3 +1542,7 @@ class _MQ2w:
 def _helper_nvmfv(x):
     # step 409
     return x + 409
+
+
+class _MI4k:
+    version = 410

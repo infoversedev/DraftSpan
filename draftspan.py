@@ -1548,3 +1548,7 @@ class _MI4k:
     version = 410
 
 # TODO: revisit logic (cj7xk)
+
+
+class _MRhg:
+    version = 412
